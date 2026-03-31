@@ -1,0 +1,28 @@
+--- AUDIO DIAGNOSTICS ---
+Mixer: Port Altoparlanti (2- USB Audio Devi
+  -> Non-DataLine: SPEAKER target port
+Mixer: Port Microfono (2- USB Audio Device)
+  -> Non-DataLine: Volume master target port
+Mixer: Driver audio principale
+Mixer: Altoparlanti (2- USB Audio Device)
+Mixer: Driver primario di acquisizione suoni
+  -> Recording Formats Supported: 8
+     - PCM_UNSIGNED unknown sample rate, 8 bit, mono, 1 bytes/frame
+     - PCM_SIGNED unknown sample rate, 8 bit, mono, 1 bytes/frame
+     - PCM_SIGNED unknown sample rate, 16 bit, mono, 2 bytes/frame, little-endian
+     - PCM_SIGNED unknown sample rate, 16 bit, mono, 2 bytes/frame, big-endian
+     - PCM_UNSIGNED unknown sample rate, 8 bit, stereo, 2 bytes/frame
+     - PCM_SIGNED unknown sample rate, 8 bit, stereo, 2 bytes/frame
+     - PCM_SIGNED unknown sample rate, 16 bit, stereo, 4 bytes/frame, little-endian
+     - PCM_SIGNED unknown sample rate, 16 bit, stereo, 4 bytes/frame, big-endian
+Mixer: Microfono (2- USB Audio Device)
+  -> Recording Formats Supported: 8
+     - PCM_UNSIGNED unknown sample rate, 8 bit, mono, 1 bytes/frame
+     - PCM_SIGNED unknown sample rate, 8 bit, mono, 1 bytes/frame
+     - PCM_SIGNED unknown sample rate, 16 bit, mono, 2 bytes/frame, little-endian
+     - PCM_SIGNED unknown sample rate, 16 bit, mono, 2 bytes/frame, big-endian
+     - PCM_UNSIGNED unknown sample rate, 8 bit, stereo, 2 bytes/frame
+     - PCM_SIGNED unknown sample rate, 8 bit, stereo, 2 bytes/frame
+     - PCM_SIGNED unknown sample rate, 16 bit, stereo, 4 bytes/frame, little-endian
+     - PCM_SIGNED unknown sample rate, 16 bit, stereo, 4 bytes/frame, big-endian
+-------------------------

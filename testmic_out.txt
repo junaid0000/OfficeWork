@@ -1,0 +1,4 @@
+Java Version: 21.0.10
+FAILED Driver primario di acquisizione suoni -> line with format PCM_SIGNED 16000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian not supported.
+FAILED Microfono (2- USB Audio Device) -> line with format PCM_SIGNED 16000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian not supported.
+FAILED DEFAULT -> line with format PCM_SIGNED 16000.0 Hz, 16 bit, mono, 2 bytes/frame, little-endian not supported.

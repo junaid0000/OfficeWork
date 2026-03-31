@@ -1,0 +1,4 @@
+ NOMESESSIONE      NOMEUTENTE               ID  STATO   TIPO        DISPOSITIVO 
+ services                                            0  Disc                        
+>console                   junaidmunir.janjua        1  Attivo                      
+ rdp-tcp                                         65536  Rimani in ascolto                      

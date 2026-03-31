@@ -1,0 +1,5 @@
+Got USB line from: Microfono (2- USB Audio Device)
+Attempting to open with: PCM_SIGNED unknown sample rate, 16 bit, mono, 2 bytes/frame, little-endian
+Failed: invalid frame rate: NOT_SPECIFIED
+Attempting to open with: PCM_SIGNED unknown sample rate, 16 bit, stereo, 4 bytes/frame, little-endian
+Failed: invalid frame rate: NOT_SPECIFIED
